@@ -23,7 +23,7 @@ The interface is in German. The data files and commands are German too (`Aufgabe
 
 ## Install
 
-You need Python 3.10 or newer. There are no other dependencies.
+You need Python 3.9 or newer. There are no other dependencies.
 
 ```bash
 git clone <repository-url> dojo
