@@ -26,7 +26,7 @@ The interface is in German. The data files and commands are German too (`Aufgabe
 You need Python 3.9 or newer. There are no other dependencies.
 
 ```bash
-git clone <repository-url> dojo
+git clone https://github.com/Erikb46/dojo.git
 cd dojo
 python3 -m dojo init     # creates ./data with example data of a fictional student
 python3 -m dojo serve    # http://127.0.0.1:8765
