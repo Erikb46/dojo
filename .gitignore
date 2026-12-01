@@ -1,0 +1,21 @@
+# Deine Daten bleiben bei dir
+/data/
+*.db
+*.sqlite*
+.cache/
+*.log
+*.pid
+
+# Zugangsdaten und lokale Einstellungen
+.env
+.env.*
+!.env.example
+
+# Python, Editor, System
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/

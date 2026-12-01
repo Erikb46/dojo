@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Mentor">
+  <rect width="120" height="120" fill="#15161A"/>
+  <path d="M18 120c2-26 18-38 42-38s40 12 42 38z" fill="#F6F4F0"/>
+  <path d="M46 84l14 20 14-20" fill="none" stroke="#15161A" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="34" y="106" width="52" height="9" rx="2" fill="#E10600"/>
+  <circle cx="60" cy="52" r="25" fill="#E8C9A8"/>
+  <path d="M35 44h50v9H35z" fill="#E10600"/>
+  <path d="M85 46l16-7-3 10 10 5-23 0z" fill="#E10600"/>
+  <circle cx="51" cy="60" r="2.6" fill="#15161A"/><circle cx="69" cy="60" r="2.6" fill="#15161A"/>
+  <path d="M52 68q8 6 16 0" fill="none" stroke="#15161A" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

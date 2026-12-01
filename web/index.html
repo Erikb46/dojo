@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dojo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="/static/dojo.css">
+<link rel="icon" href="/static/mentor.svg">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <button class="avatar" id="avatar" aria-label="Etwas festhalten"><img src="/static/mentor.svg" alt=""><i class="online"></i></button>
+    <div class="bubble" id="bubble" role="status"></div>
+    <span class="logo" data-mentor>Sensei</span><span class="sub" data-rolle>Mentor</span></div>
+  <div class="status"><span id="stand" class="muted"></span>
+    <button id="weiterdenken" class="btn ghost" title="Kopiert deine Lage als Text, zum Beispiel für einen Chat mit einer KI oder deinem Buddy">Lage kopieren</button></div>
+</header>
+<main><section class="tab aktiv" id="dojo"><p class="muted">Das Dojo wird aufgeschlossen …</p></section></main>
+
+<aside id="chat" class="chat" aria-hidden="true">
+  <div class="chat-kopf"><img src="/static/mentor.svg" alt=""><div><b data-mentor>Sensei</b><span>hält fest, was du sagst</span></div>
+    <button class="btn ghost" id="chat-zu" aria-label="Schließen">✕</button></div>
+  <div class="chat-verlauf" id="chat-verlauf"></div>
+  <div class="chips" id="chat-chips">
+    <button data-say="Was steht an?">Was steht an?</button><button data-say="sport">Sport</button></div>
+  <form class="chat-eingabe" id="chat-form">
+    <textarea id="chat-text" rows="2" placeholder="z. B. „neu: Kapitel 2 überarbeiten“, „A2 tag di“, „A2 dauer 45“, „A2 engpass“, „geschafft BA 2“, „zusage Kapitel 2 bis Freitag“"></textarea>
+    <button type="button" class="btn ghost mic" id="mic" title="Diktieren">🎙</button>
+    <button class="btn rot" type="submit">Senden</button>
+  </form>
+</aside>
+<div id="ritual" class="ritual" aria-hidden="true"></div>
+<div id="toast" class="toast"></div>
+<script src="/static/dojo.js"></script>
+</body>
+</html>
